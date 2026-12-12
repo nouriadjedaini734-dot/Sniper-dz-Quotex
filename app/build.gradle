@@ -1,0 +1,25 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.qxsig.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.qxsig.app'
+        minSdk 24
+        targetSdk 34
+        versionCode 3300
+        versionName '7.33.0'
+    }
+
+    buildTypes {
+        release { minifyEnabled false }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
